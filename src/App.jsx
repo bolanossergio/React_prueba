@@ -1,13 +1,10 @@
-import './App'
+import Saludo from './components/Saludo';
 function App() {
- 
-
   return (
     <main>
-    <h1>catalogo Cena</h1>
-    <p>Proyecto base Listo!👾</p>
-    </main>
-  )
-}
+      <Saludo />
 
-export default App
+    </main>
+  );
+}
+export default App;
